@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { FiChevronRight, FiX } from 'react-icons/fi'
-import storyImageOne from '../../assets/Images/img-5.jpg'
-import storyImageTwo from '../../assets/Images/img-4.jpg'
+import storyImageOne from '../../assets/Images/IMG-5.jpg'
+import storyImageTwo from '../../assets/Images/IMG-4.jpg'
 import VideoCard from './VideoCard'
 
 const videosData = [
